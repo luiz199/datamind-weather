@@ -7,7 +7,8 @@ export async function GET(request: Request) {
   const lon = searchParams.get("lon")
   const type = searchParams.get("type") || "weather"
 
-  const apiKey = process.env.NEXT_PUBLIC_OPENWEATHER_KEY?.trim()
+  // NEXT_PUBLIC_OPENWEATHER_KEY é o nome antigo, aceito para não derrubar instalações existentes
+  const apiKey = (process.env.OPENWEATHER_KEY || process.env.NEXT_PUBLIC_OPENWEATHER_KEY)?.trim()
 
   if (!apiKey) {
     if (type === "forecast") {
