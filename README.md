@@ -23,8 +23,10 @@ npm install
 Crie um arquivo `.env.local` com a sua chave da [OpenWeather](https://openweathermap.org/api). Sem a chave, o app abre com dados de exemplo.
 
 ```
-NEXT_PUBLIC_OPENWEATHER_KEY=
+OPENWEATHER_KEY=
 ```
+
+A chave é usada só no servidor e não vai para o navegador.
 
 ```bash
 npm run dev
